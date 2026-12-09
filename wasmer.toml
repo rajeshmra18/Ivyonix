@@ -1,7 +1,7 @@
 [package]
-name = "ivyonix/website"
+name = "ivyonixtechnologies/ivyonix"
 version = "0.1.0"
-description = "Company static website"
+description = "Ivyonix Technologies Website"
 
 [dependencies]
 "wasmer/static-web-server" = "^1"
