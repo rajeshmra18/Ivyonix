@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivyonixtechnologies.co.in/sitemap.xml

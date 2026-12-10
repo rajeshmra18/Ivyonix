@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://ivyonixtechnologies.co.in/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <!-- നിങ്ങൾക്ക് About Us പേജ് (ഉദാഹരണത്തിന് about.html) ഉണ്ടെങ്കിൽ താഴെ കാണുന്ന ഭാഗം കൂടി ഉൾപ്പെടുത്താം -->
+  <!--
+  <url>
+    <loc>https://ivyonixtechnologies.co.in/about.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  -->
+</urlset>
